@@ -22,7 +22,8 @@ fast-machines:
   use-energy: true
 
   # Whether crafting a Slimefun item needs it to be unlocked first.
-  require-sf-research: false
+  # On by default, so fast machines can not be used to skip researches.
+  require-sf-research: true
 
   # Whether to use ItemStack's own isSimilar to compare items.
   use-bukkit-item-comparison: false
